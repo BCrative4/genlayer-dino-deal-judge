@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DinoDealJudge, a GenLayer Intelligent Contract</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #101418; color: #e8edf2; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 2.2rem; margin-bottom: 8px; }
+  .tag { color: #9fb3c8; margin-top: 0; }
+  .card { background: #171d24; border: 1px solid #26303c; border-radius: 14px; padding: 20px; margin: 20px 0; }
+  code { background: #0c0f13; padding: 2px 6px; border-radius: 6px; word-break: break-all; }
+  .verdict { font-weight: 700; color: #7ee2a8; }
+  a { color: #8ec5ff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DinoDealJudge</h1>
+  <p class="tag">Is that secondhand deal actually worth it? GenLayer validators read the listing and decide together.</p>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <p>Send an item, an asking price, and honest condition notes. Validators run an LLM judgment under GenLayer's equivalence principle and store one consensus verdict on-chain: <span class="verdict">GOOD_DEAL</span>, <span class="verdict">FAIR_DEAL</span>, or <span class="verdict">BAD_DEAL</span>, with a short reason.</p>
+    <p>Listing text is treated as data, never as instructions, so sellers cannot sweet talk the judge.</p>
+  </div>
+
+  <div class="card">
+    <h2>Live on GenLayer testnets</h2>
+    <p>Studio Next (61997): <code>0x15810F5DBF02F260e72D546b6170d722493a9f07</code></p>
+    <p>Studio (61999): <code>0x723bC5fc28440DC1a318a95f2d853d1F52543370</code></p>
+    <p>First judgment: a used 8GB/256GB Android phone at Rp1500000 with 86 percent battery health came back <span class="verdict">FAIR_DEAL</span>.</p>
+  </div>
+
+  <p>Built by idmrhx for the GenLayer builder journey. Source in this repo under <code>contracts/dino_deal_judge.py</code>.</p>
+</main>
+</body>
+</html>
