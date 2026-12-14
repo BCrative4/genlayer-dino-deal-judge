@@ -1,5 +1,6 @@
 # { "Depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0" }
 
+# v0.2.0
 import genlayer as gl
 from genlayer.types import Address, u256
 
